@@ -1,6 +1,8 @@
 import os
 from PIL import Image, ImageDraw, ImageFont
 
+import utils.transport
+import utils.session
 os.makedirs('public', exist_ok=True)
 
 sizes = [16, 32, 48, 128]
